@@ -76,7 +76,7 @@ Las contribuciones son bienvenidas. Por favor:
 4. Push a la rama (`git push origin feature/mejora`)
 5. Abre un Pull Request
 
-## 📄 Licencia
+📄 Licencia
 
 MIT License - siéntete libre de usar este código para tus propios proyectos.
 
