@@ -12,7 +12,7 @@ Portfolio web moderno y responsivo construido con HTML, CSS y JavaScript vanilla
 - 🍔 Menú hamburguesa animado
 - 📊 Secciones: Hero, Servicios, Proyectos, Sobre mí, Contacto
 
-## 🛠️ Tecnologías
+ 🛠️ Tecnologías
 
 - HTML5
 - CSS3 (Flexbox, Animations, Gradients)
