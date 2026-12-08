@@ -38,7 +38,7 @@ Busca y reemplaza en el CSS:
 - `crimson` → tu color primario
 - `#667eea` → color de gradientes
 
-### Modificar contenido
+Modificar contenido
 Edita el HTML en las secciones correspondientes:
 - Hero: línea 280
 - Servicios: línea 295
