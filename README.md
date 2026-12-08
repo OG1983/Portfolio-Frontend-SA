@@ -45,7 +45,7 @@ Edita el HTML en las secciones correspondientes:
 - Proyectos: línea 320
 - Contacto: línea 380
 
-## 📱 Breakpoints Responsive
+ 📱 Breakpoints Responsive
 
 - Móvil: < 768px
 - Tablet: 768px - 1199px  
